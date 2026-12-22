@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corner Player: your camera in a corner of the TV</title>
+<meta name="description" content="Open-source picture in picture for Android TV. Your own camera, stream or HDMI input in a corner, over any app.">
+<meta property="og:title" content="Corner Player">
+<meta property="og:description" content="Open-source picture in picture for Android TV. Your own camera, stream or HDMI input in a corner, over any app.">
+<meta property="og:url" content="https://maxhayim.github.io/corner-player/">
+<meta property="og:image" content="https://maxhayim.github.io/corner-player/img/doorbell-popup.png">
+<link rel="canonical" href="https://maxhayim.github.io/corner-player/">
+<link rel="icon" href="img/logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+<nav><img src="img/logo.png" width="36" height="36" alt="">Corner Player<a href="https://github.com/maxhayim/corner-player">GitHub</a></nav>
+<div class="hero">
+<h1>Keep an eye on the door. Keep watching.</h1>
+<p class="lead">Corner Player puts your own camera, stream or HDMI input in a corner of your Android TV, over any app. The remote keeps working as before, and the window is silent unless you turn its sound on.</p>
+<div class="go">
+  <a class="btn" href="https://github.com/maxhayim/corner-player/releases/latest">Download the APK</a>
+  <a class="btn alt" href="https://github.com/maxhayim/corner-player#installation-and-setup">Setup guide</a>
+</div>
+<div class="tv" data-corner="br" data-size="33"><span>What you're watching</span><div class="pip">Front door</div></div>
+<div class="pick" role="group" aria-label="Corner"><button data-corner="tl">Top left</button><button data-corner="tr">Top right</button><button data-corner="bl">Bottom left</button><button data-corner="br" aria-pressed="true">Bottom right</button></div>
+<div class="pick" role="group" aria-label="Size"><button data-size="25">25%</button><button data-size="33" aria-pressed="true">33%</button><button data-size="40">40%</button></div>
+</div>
+</div></header>
+<main>
+<section><div class="wrap">
+<h2>On a real TV</h2>
+<div class="shots"><figure><img class="frame" src="img/doorbell-popup.png" width="1280" height="720" alt="A doorbell popup in the corner of a TV home screen" loading=lazy><figcaption>A doorbell popup. The door camera here is a test picture.</figcaption></figure><figure><img class="frame" src="img/screenshot.jpg" width="1280" height="720" alt="A video playing in the corner of a TV home screen" loading=lazy><figcaption>A test stream of <a href="https://peach.blender.org/">Big Buck Bunny</a> (© Blender Foundation, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>).</figcaption></figure></div><p>App banners belong to their owners.</p>
+</div></section>
+<section><div class="wrap">
+<h2>What it plays</h2>
+<dl>
+  <dt>Your cameras</dt><dd>RTSP and HTTP cameras by name, including snapshot and MJPEG ones. It can show each in turn.</dd>
+  <dt>Your playlist</dt><dd>Channels from an M3U playlist you point it at. It comes with no channels and points to none.</dd>
+  <dt>HDMI inputs</dt><dd>On a TV with HDMI inputs, any of them: a console, a set-top box.</dd>
+  <dt>Your doorbell</dt><dd>A ring from Home Assistant shows who is at the door over the camera picture, then closes by itself. <a href="https://github.com/maxhayim/corner-player/blob/main/docs/doorbell.md">Doorbell guide</a></dd>
+</dl>
+</div></section>
+<section><div class="wrap">
+<h2>Private by default</h2>
+<p>It connects only to the addresses you give it. Network control is off until you switch it on, and every request then needs the TV's token. No telemetry, no update checks, no ads.</p>
+</div></section>
+<section><div class="wrap">
+<h2>Install</h2>
+<ol>
+  <li>Download the APK from the <a href="https://github.com/maxhayim/corner-player/releases/latest">latest release</a>, and the project's <code>install.sh</code>.</li>
+  <li>Switch on network debugging on the TV.</li>
+  <li>From a computer with ADB, run:<pre>TV_HOST=&lt;tv ip&gt; APK=CornerPlayer-x.y.z.apk ./install.sh</pre></li>
+</ol><p>Needs Android TV or Google TV on Android 8 or newer.</p>
+</div></section>
+</main>
+<footer><div class="wrap">MIT License. <a href="https://github.com/maxhayim/corner-player">Source on GitHub</a> · <a href="https://github.com/maxhayim/corner-player/issues">Report a problem</a></div></footer>
+<script src="site.js"></script>
+</body>
+</html>

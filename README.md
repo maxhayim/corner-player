@@ -19,6 +19,8 @@
 
 <h1>Corner Player</h1>
 
+<p><strong>Website:</strong> <a href="https://maxhayim.github.io/corner-player/">maxhayim.github.io/corner-player</a></p>
+
 <p>Corner Player is an open-source picture-in-picture app for Android TV. Your own camera (a baby monitor, the front door), a stream from your own M3U playlist or one of the TV's HDMI inputs plays in a small window in a corner, over whatever you're watching: any app, Live TV or an HDMI input. The window never takes the remote's keys, so the app below keeps working as before, and it is silent unless you turn its sound on.</p>
 
 <p>It is for your own cameras and streams: it comes with no channels and points to none, and it only plays the addresses you give it.</p>
